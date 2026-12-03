@@ -1,0 +1,1437 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026-12-03.3",
+  "id": "hangar-france",
+  "aircraft": [
+    {
+      "id": "d_371",
+      "name": "D.371",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.0,
+        "rb": 1.0,
+        "sb": 1.0
+      },
+      "purchase": {
+        "kind": "free",
+        "silverLions": 0
+      },
+      "researchPoints": 0,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_371",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_371.png"
+    },
+    {
+      "id": "d_373",
+      "name": "D.373",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.0,
+        "rb": 1.0,
+        "sb": 1.0
+      },
+      "purchase": {
+        "kind": "free",
+        "silverLions": 0
+      },
+      "researchPoints": 0,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_373",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_373.png"
+    },
+    {
+      "id": "spad_13",
+      "name": "SPAD S.XIII",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.0,
+        "rb": 1.0,
+        "sb": 1.0
+      },
+      "purchase": {
+        "kind": "unavailable",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/spad_13",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/spad_13.png"
+    },
+    {
+      "id": "potez_633",
+      "name": "Potez 633",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 1.3,
+        "rb": 1.3,
+        "sb": 1.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 700
+      },
+      "researchPoints": 2900,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/potez_633",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/potez_633.png"
+    },
+    {
+      "id": "caudron_cr714",
+      "name": "C.R.714",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.3,
+        "rb": 1.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 700
+      },
+      "researchPoints": 2900,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/caudron_cr714",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/caudron_cr714.png"
+    },
+    {
+      "id": "d_500",
+      "name": "D.500",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.0,
+        "rb": 1.0,
+        "sb": 1.0
+      },
+      "purchase": {
+        "kind": "free",
+        "silverLions": 0
+      },
+      "researchPoints": 0,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_500",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_500.png"
+    },
+    {
+      "id": "d_501",
+      "name": "D.501",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.7,
+        "rb": 1.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 700
+      },
+      "researchPoints": 1500,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_501",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_501.png"
+    },
+    {
+      "id": "br_693_ab2",
+      "name": "Br.693AB2",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 2.7,
+        "rb": 2.0,
+        "sb": 1.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 2100
+      },
+      "researchPoints": 4000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/br_693_ab2",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/br_693_ab2.png"
+    },
+    {
+      "id": "f_222_2",
+      "name": "F.222.2",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 1.7,
+        "rb": 2.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 2100
+      },
+      "researchPoints": 4000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/f_222_2",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/f_222_2.png"
+    },
+    {
+      "id": "ms_405c1",
+      "name": "M.S.405C1",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 2.3,
+        "rb": 2.0,
+        "sb": 1.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 2100
+      },
+      "researchPoints": 4000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/ms_405c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/ms_405c1.png"
+    },
+    {
+      "id": "ms_406c1",
+      "name": "M.S.406C1",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 2.3,
+        "rb": 2.0,
+        "sb": 2.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 6300
+      },
+      "researchPoints": 3000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/ms_406c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/ms_406c1.png"
+    },
+    {
+      "id": "mb_174_a3",
+      "name": "M.B.174A-3",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 2.0,
+        "rb": 2.7,
+        "sb": 2.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 6300
+      },
+      "researchPoints": 3000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_174_a3",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_174_a3.png"
+    },
+    {
+      "id": "d_510",
+      "name": "Pallier's D.510",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.7,
+        "rb": 1.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_510",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_510.png"
+    },
+    {
+      "id": "late_298d",
+      "name": "Late 298D",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 1.3,
+        "rb": 1.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/late_298d",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/late_298d.png"
+    },
+    {
+      "id": "d_371_hs9",
+      "name": "D.371 H.S.9",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.7,
+        "rb": 1.3,
+        "sb": 1.3
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_371_hs9",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_371_hs9.png"
+    },
+    {
+      "id": "mb_151c1",
+      "name": "M.B.151C.1",
+      "techTree": "FR",
+      "rank": 1,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 1.7,
+        "rb": 1.7,
+        "sb": 1.7
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_151c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_151c1.png"
+    },
+    {
+      "id": "ms_410c1",
+      "name": "M.S.410",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 2.3,
+        "rb": 2.3,
+        "sb": 2.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 10000
+      },
+      "researchPoints": 7900,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/ms_410c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/ms_410c1.png"
+    },
+    {
+      "id": "potez_630",
+      "name": "Potez 630",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 2.7,
+        "rb": 2.3,
+        "sb": 1.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 10000
+      },
+      "researchPoints": 7900,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/potez_630",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/potez_630.png"
+    },
+    {
+      "id": "potez_631",
+      "name": "Potez 631",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 2.7,
+        "rb": 2.3,
+        "sb": 2.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 16000
+      },
+      "researchPoints": 4600,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/potez_631",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/potez_631.png"
+    },
+    {
+      "id": "nc_223_3",
+      "name": "N.C.223.3",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 2.7,
+        "rb": 3.0,
+        "sb": 2.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 10000
+      },
+      "researchPoints": 7900,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/nc_223_3",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/nc_223_3.png"
+    },
+    {
+      "id": "vg_33",
+      "name": "V.G.33C-1",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 2.7,
+        "sb": 2.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 16000
+      },
+      "researchPoints": 9200,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/vg_33",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/vg_33.png"
+    },
+    {
+      "id": "d_520_france",
+      "name": "D.520",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 3.0,
+        "sb": 2.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 22000
+      },
+      "researchPoints": 5600,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/d_520_france",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/d_520_france.png"
+    },
+    {
+      "id": "mb_175t",
+      "name": "M.B.175T",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 3.3,
+        "sb": 3.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 32000
+      },
+      "researchPoints": 14000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_175t",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_175t.png"
+    },
+    {
+      "id": "leo_451_early",
+      "name": "LeO 451 early",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 3.0,
+        "sb": 3.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 16000
+      },
+      "researchPoints": 9200,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/leo_451_early",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/leo_451_early.png"
+    },
+    {
+      "id": "leo_451_late",
+      "name": "LeO 451 Late",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 3.0,
+        "sb": 3.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 22000
+      },
+      "researchPoints": 5600,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/leo_451_late",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/leo_451_late.png"
+    },
+    {
+      "id": "mb_152c1",
+      "name": "M.B.152C1",
+      "techTree": "FR",
+      "rank": 2,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 3.0,
+        "rb": 2.3,
+        "sb": 2.3
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_152c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_152c1.png"
+    },
+    {
+      "id": "vb_10c1",
+      "name": "VB.10C-1",
+      "techTree": "FR",
+      "rank": 3,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 3.7,
+        "rb": 4.0,
+        "sb": 3.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 47000
+      },
+      "researchPoints": 18000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/vb_10c1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/vb_10c1.png"
+    },
+    {
+      "id": "mb_157",
+      "name": "M.B.157",
+      "techTree": "FR",
+      "rank": 3,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 3.7,
+        "rb": 3.7,
+        "sb": 3.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 47000
+      },
+      "researchPoints": 18000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_157",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_157.png"
+    },
+    {
+      "id": "vb_10_02",
+      "name": "VB.10-02",
+      "techTree": "FR",
+      "rank": 3,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 4.3,
+        "rb": 4.7,
+        "sb": 4.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 76000
+      },
+      "researchPoints": 26000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/vb_10_02",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/vb_10_02.png"
+    },
+    {
+      "id": "mb_162",
+      "name": "M.B.162",
+      "techTree": "FR",
+      "rank": 3,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 4.0,
+        "rb": 5.0,
+        "sb": 4.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 76000
+      },
+      "researchPoints": 26000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mb_162",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mb_162.png"
+    },
+    {
+      "id": "so_8000_narval",
+      "name": "S.O.8000 Narval",
+      "techTree": "FR",
+      "rank": 4,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 5.7,
+        "rb": 5.3,
+        "sb": 5.7
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_8000_narval",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_8000_narval.png"
+    },
+    {
+      "id": "md_450b_ouragan",
+      "name": "M.D.450B Ouragan",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 7.3,
+        "rb": 7.7,
+        "sb": 7.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 270000
+      },
+      "researchPoints": 95000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_450b_ouragan",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_450b_ouragan.png"
+    },
+    {
+      "id": "md_450b_barougan",
+      "name": "M.D.450B Barougan",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 7.3,
+        "rb": 7.7,
+        "sb": 7.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 300000
+      },
+      "researchPoints": 53000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_450b_barougan",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_450b_barougan.png"
+    },
+    {
+      "id": "so_4050_vautour_2n_late",
+      "name": "Vautour IIN(M)",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 8.7,
+        "rb": 8.3,
+        "sb": 8.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 300000
+      },
+      "researchPoints": 105000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_4050_vautour_2n_late",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_4050_vautour_2n_late.png"
+    },
+    {
+      "id": "md_452_mystere_2a",
+      "name": "M.D.452 IIA",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 8.0,
+        "rb": 8.0,
+        "sb": 8.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 300000
+      },
+      "researchPoints": 105000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_452_mystere_2a",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_452_mystere_2a.png"
+    },
+    {
+      "id": "md_452_mystere_2c_preproduction",
+      "name": "M.D.452 IIC",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 8.7,
+        "rb": 8.3,
+        "sb": 8.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 340000
+      },
+      "researchPoints": 61000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_452_mystere_2c_preproduction",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_452_mystere_2c_preproduction.png"
+    },
+    {
+      "id": "se_203",
+      "name": "SE.203 Aquilon 203",
+      "techTree": "FR",
+      "rank": 5,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 8.0,
+        "rb": 8.0,
+        "sb": 8.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 300000
+      },
+      "researchPoints": 105000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/se_203",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/se_203.png"
+    },
+    {
+      "id": "md_454_mystere_4a",
+      "name": "Mystere IVA",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 9.0,
+        "rb": 8.7,
+        "sb": 8.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 420000
+      },
+      "researchPoints": 150000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_454_mystere_4a",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_454_mystere_4a.png"
+    },
+    {
+      "id": "md_460",
+      "name": "Super Mystere B2",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 9.0,
+        "rb": 9.0,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 480000
+      },
+      "researchPoints": 86000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_460",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_460.png"
+    },
+    {
+      "id": "so_4050_vautour_2b",
+      "name": "S.O.4050 Vautour IIB",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 9.7,
+        "rb": 8.7,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 420000
+      },
+      "researchPoints": 150000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_4050_vautour_2b",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_4050_vautour_2b.png"
+    },
+    {
+      "id": "so_4050_vautour_2a",
+      "name": "S.O.4050 Vautour IIA",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 9.7,
+        "rb": 8.7,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 480000
+      },
+      "researchPoints": 86000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_4050_vautour_2a",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_4050_vautour_2a.png"
+    },
+    {
+      "id": "alpha_jet_e",
+      "name": "Alpha Jet E",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 9.0,
+        "rb": 9.0,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 480000
+      },
+      "researchPoints": 170000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/alpha_jet_e",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/alpha_jet_e.png"
+    },
+    {
+      "id": "etndard_4m",
+      "name": "Etendard IVM",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 9.3,
+        "rb": 9.0,
+        "sb": 9.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 480000
+      },
+      "researchPoints": 170000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/etndard_4m",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/etndard_4m.png"
+    },
+    {
+      "id": "so_4050_vautour_2n",
+      "name": "Vautour IIN(C)",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 9.7,
+        "rb": 8.7,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_4050_vautour_2n",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_4050_vautour_2n.png"
+    },
+    {
+      "id": "mirage_milan",
+      "name": "Milan",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 9.3,
+        "rb": 9.7,
+        "sb": 9.7
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_milan",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_milan.png"
+    },
+    {
+      "id": "so_4050_vautour_2a_iaf",
+      "name": "Vautour IIA IDF/AF",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "bomber",
+      "airBattleRating": {
+        "ab": 9.7,
+        "rb": 8.7,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/so_4050_vautour_2a_iaf",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/so_4050_vautour_2a_iaf.png"
+    },
+    {
+      "id": "md_460_yt_cup_2019",
+      "name": "␙Super Mystere B2",
+      "techTree": "FR",
+      "rank": 6,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 9.0,
+        "rb": 9.0,
+        "sb": 9.0
+      },
+      "purchase": {
+        "kind": "unavailable",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/md_460_yt_cup_2019",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/md_460_yt_cup_2019.png"
+    },
+    {
+      "id": "mirage_3c",
+      "name": "Mirage IIIC",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 10.3,
+        "rb": 10.0,
+        "sb": 10.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 580000
+      },
+      "researchPoints": 210000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_3c",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_3c.png"
+    },
+    {
+      "id": "mirage_3e",
+      "name": "Mirage IIIE",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 10.7,
+        "rb": 10.7,
+        "sb": 11.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 630000
+      },
+      "researchPoints": 115000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_3e",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_3e.png"
+    },
+    {
+      "id": "mirage_5f",
+      "name": "Mirage 5F",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 10.3,
+        "rb": 10.0,
+        "sb": 10.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 580000
+      },
+      "researchPoints": 210000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_5f",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_5f.png"
+    },
+    {
+      "id": "super_etendard_97",
+      "name": "Super Etendard",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 10.3,
+        "rb": 10.3,
+        "sb": 10.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 580000
+      },
+      "researchPoints": 210000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/super_etendard_97",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/super_etendard_97.png"
+    },
+    {
+      "id": "mirage_5ba",
+      "name": "▄Mirage 5BA",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 10.3,
+        "rb": 10.3,
+        "sb": 10.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 580000
+      },
+      "researchPoints": 210000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_5ba",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_5ba.png"
+    },
+    {
+      "id": "mirage_f1c",
+      "name": "Mirage F1C",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.0,
+        "rb": 12.0,
+        "sb": 11.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 720000
+      },
+      "researchPoints": 260000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_f1c",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_f1c.png"
+    },
+    {
+      "id": "mirage_f1ct",
+      "name": "Mirage F1CT",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.0,
+        "rb": 12.0,
+        "sb": 11.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 720000
+      },
+      "researchPoints": 260000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_f1ct",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_f1ct.png"
+    },
+    {
+      "id": "jaguar_a",
+      "name": "Jaguar A",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 10.7,
+        "rb": 10.7,
+        "sb": 10.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 630000
+      },
+      "researchPoints": 230000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/jaguar_a",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/jaguar_a.png"
+    },
+    {
+      "id": "jaguar_e",
+      "name": "Jaguar E",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 10.3,
+        "rb": 10.7,
+        "sb": 10.3
+      },
+      "purchase": {
+        "kind": "unavailable",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/jaguar_e",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/jaguar_e.png"
+    },
+    {
+      "id": "mirage_f1c_200",
+      "name": "Mirage F1C-200",
+      "techTree": "FR",
+      "rank": 7,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.0,
+        "rb": 12.0,
+        "sb": 11.7
+      },
+      "purchase": {
+        "kind": "premium",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_f1c_200",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_f1c_200.png"
+    },
+    {
+      "id": "mirage_2000c_s5",
+      "name": "Mirage 2000C-S5",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.3,
+        "rb": 12.3,
+        "sb": 12.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 780000
+      },
+      "researchPoints": 290000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_2000c_s5",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_2000c_s5.png"
+    },
+    {
+      "id": "mirage_4000",
+      "name": "Mirage 4000",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.7,
+        "rb": 13.0,
+        "sb": 13.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 860000
+      },
+      "researchPoints": 320000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_4000",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_4000.png"
+    },
+    {
+      "id": "mirage_2000d_r1",
+      "name": "Mirage 2000D-R1",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 12.3,
+        "rb": 12.3,
+        "sb": 12.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 780000
+      },
+      "researchPoints": 290000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_2000d_r1",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_2000d_r1.png"
+    },
+    {
+      "id": "mirage_2000_5f",
+      "name": "Mirage 2000-5F",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 14.0,
+        "rb": 14.3,
+        "sb": 14.3
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 940000
+      },
+      "researchPoints": 350000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_2000_5f",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_2000_5f.png"
+    },
+    {
+      "id": "mirage_2000d_rmv",
+      "name": "Mirage 2000D-RMV",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "strike_aircraft",
+      "airBattleRating": {
+        "ab": 12.7,
+        "rb": 12.7,
+        "sb": 12.7
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 860000
+      },
+      "researchPoints": 320000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_2000d_rmv",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_2000d_rmv.png"
+    },
+    {
+      "id": "mirage_2000c_s4",
+      "name": "Mirage 2000C-S4",
+      "techTree": "FR",
+      "rank": 8,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 12.3,
+        "rb": 12.3,
+        "sb": 12.3
+      },
+      "purchase": {
+        "kind": "unavailable",
+        "silverLions": null
+      },
+      "researchPoints": null,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/mirage_2000c_s4",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/mirage_2000c_s4.png"
+    },
+    {
+      "id": "rafale_c_f3",
+      "name": "Rafale C F3",
+      "techTree": "FR",
+      "rank": 9,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 15.0,
+        "rb": 15.0,
+        "sb": 15.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 1080000
+      },
+      "researchPoints": 400000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/rafale_c_f3",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/rafale_c_f3.png"
+    },
+    {
+      "id": "rafale_m_f3r",
+      "name": "Rafale M F3-R",
+      "techTree": "FR",
+      "rank": 9,
+      "role": "fighter",
+      "airBattleRating": {
+        "ab": 15.0,
+        "rb": 15.0,
+        "sb": 15.0
+      },
+      "purchase": {
+        "kind": "silver_lions",
+        "silverLions": 1080000
+      },
+      "researchPoints": 400000,
+      "source": {
+        "url": "https://wiki.warthunder.com/unit/rafale_m_f3r",
+        "checkedOn": "2026-12-03"
+      },
+      "imageUrl": "https://static.encyclopedia.warthunder.com/images/rafale_m_f3r.png"
+    }
+  ]
+}
