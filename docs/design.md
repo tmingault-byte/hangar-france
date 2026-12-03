@@ -13,7 +13,7 @@
 - **Hangar** : recherche, filtres, cartes. Chaque carte donne le visuel, le nom, le rang, l’indice de bataille aérien réaliste, le prix d’achat, le statut et le favori.
   - **Fiche** : nom et actions de suivi, visuel agrandi, indices Arcade, Réaliste et Simulation, prix, points de recherche et lien wiki daté. Afficher les autres modes d’obtention documentés.
 - **Collection** : avions débloqués, liste d’envies et total. Ouvrir ici l’ajout manuel et les commandes de publication.
-- **Profil** : espace utilisé, plafond de 100 Mio, risque de perte à la désinstallation et version du catalogue.
+- **Profil** : risque de perte à la désinstallation et version du catalogue.
 - **Liste publiée** : vue accessible par lien, distincte de la collection privée, avec l’action « Reprendre la liste » pour le profil destinataire.
 
 ## Principes d’interface
@@ -23,7 +23,7 @@
 - Nommer les gestes et leurs effets. « Marquer comme débloqué », « Achat : 22 000 SL », « Toute personne qui a le lien peut ouvrir la liste ». Afficher « Gratuit » pour zéro et « Sans tarif SL » pour un prix inconnu.
 - Si une image manque, garder la carte et ses données visibles avec une vignette neutre et « Image indisponible ». Hors connexion, garder le catalogue embarqué consultable.
 - Si la recherche ne donne rien, proposer de modifier la saisie ou d’effacer les filtres. Si la liste d’envies est vide, proposer de revenir au Hangar.
-- Afficher les erreurs de saisie près du champ. En cas d’échec d’enregistrement, garder la saisie et le dernier état confirmé, puis proposer l’action adaptée : libérer de l’espace, réessayer ou recharger la fiche. Si le lien a été désactivé, afficher « Cette liste n’est plus accessible par ce lien. »
+- Afficher les erreurs de saisie près du champ. En cas d’échec d’enregistrement, garder la saisie et le dernier état confirmé, puis proposer l’action adaptée : libérer de l’espace si nécessaire, puis réessayer. Si le lien a été désactivé, afficher « Cette liste n’est plus accessible par ce lien. »
 - Prévoir des cibles tactiles de 44 points minimum et un contraste de 4,5:1 pour les textes courants. Donner un nom accessible à chaque commande, distinguer statut et favori par du texte et vérifier le parcours D.520 à 200 % et au lecteur d’écran.
 
 ## Hors périmètre V1
