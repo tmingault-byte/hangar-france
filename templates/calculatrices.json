@@ -1,0 +1,19 @@
+{
+  "id": "calculatrices",
+  "categorie": "Calculatrices",
+  "marques": [
+    "HP",
+    "TI",
+    "Casio"
+  ],
+  "champs": [
+    "logique",
+    "affichage",
+    "programmable"
+  ],
+  "wikipedia": [
+    "HP-67",
+    "HP-41C",
+    "HP 48 series"
+  ]
+}

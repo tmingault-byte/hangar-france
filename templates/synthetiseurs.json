@@ -1,0 +1,16 @@
+{
+  "id": "synthetiseurs",
+  "categorie": "Synthétiseurs",
+  "marques": [
+    "Roland",
+    "Yamaha",
+    "Korg"
+  ],
+  "champs": [
+    "synthese",
+    "polyphonie"
+  ],
+  "wikipedia": [
+    "Roland Juno-106"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ordinateurs",
+  "categorie": "Ordinateurs",
+  "marques": [
+    "Commodore",
+    "Apple",
+    "IBM"
+  ],
+  "champs": [
+    "processeur",
+    "memoire"
+  ],
+  "wikipedia": [
+    "Commodore 64"
+  ]
+}

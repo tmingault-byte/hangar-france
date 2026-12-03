@@ -1,0 +1,39 @@
+{
+  "categorie": "calculatrices",
+  "collecte": "2026-12-03T14:20:12.331669+00:00",
+  "objets": [
+    {
+      "id": "enwiki:333248",
+      "nom": "HP 48 series",
+      "histoire": "The HP 48 is a series of graphing calculators designed and produced by Hewlett-Packard from 1990 until 2003. The series includes the HP 48S, HP 48SX, HP 48G, HP 48GX, and HP 48G+, the G models being expanded and improved versions of the S models. The models with an X suffix are expandable via special RAM (memory expansion) and ROM (software application) cards. In particular, the GX models have more onboard memory than the G models. The G+ models have more onboard memory only. The SX and S models have the same amount of onboard memory. Note that the similarly named hp 48gII (2004) is not a member of the series but closely related to the HP 49g+. The calculators use Reverse Polish Notation (RPN) and the RPL programming language. The hardware architecture developed for the HP 48 series became the basis for the HP 38G, with a simplified user interface and an infix input method, and the HP 49G with various software enhancements. Likewise, the hardware and software design of the HP 48 calculators are themselves strongly influenced by other calculators in the HP line, most of all by the HP-18C and the HP-28 series.",
+      "source": "https://en.wikipedia.org/wiki/HP_48_series",
+      "licenceTexte": "CC BY-SA 4.0",
+      "specifications": {},
+      "photos": [],
+      "documentation": [],
+      "cotes": []
+    },
+    {
+      "id": "enwiki:630715",
+      "nom": "HP-41C",
+      "histoire": "The HP-41C series are programmable, expandable, continuous-memory handheld RPN calculators made by Hewlett-Packard from 1979 to 1990. The original model, HP-41C, was the first of its kind to offer alphanumeric display capabilities. Later came the HP-41CV and HP-41CX, offering more memory and functionality.",
+      "source": "https://en.wikipedia.org/wiki/HP-41C",
+      "licenceTexte": "CC BY-SA 4.0",
+      "specifications": {},
+      "photos": [],
+      "documentation": [],
+      "cotes": []
+    },
+    {
+      "id": "enwiki:30677244",
+      "nom": "HP-67/97",
+      "histoire": "The HP-67 is a magnetic card-programmable handheld calculator, introduced by Hewlett-Packard in 1976 at an MSRP of $450. A desktop version with built-in thermal printer was sold as the HP-97 at a price of $750. Collectively, they are known as the HP-67/97. Marketed as improved successors to the HP-65, the HP-67/97 were based on the technology of the \"20-series\" of calculators (HP-25, HP-19C etc.) introduced a year earlier. The two models are functionally equivalent, and programs on magnetic cards can be interchanged between them.",
+      "source": "https://en.wikipedia.org/wiki/HP-67/97",
+      "licenceTexte": "CC BY-SA 4.0",
+      "specifications": {},
+      "photos": [],
+      "documentation": [],
+      "cotes": []
+    }
+  ]
+}

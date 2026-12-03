@@ -1,0 +1,16 @@
+{
+  "id": "consoles",
+  "categorie": "Consoles de jeux",
+  "marques": [
+    "Nintendo",
+    "Sega",
+    "Sony"
+  ],
+  "champs": [
+    "generation",
+    "support"
+  ],
+  "wikipedia": [
+    "Game Boy"
+  ]
+}
