@@ -1,0 +1,97 @@
+{
+  "name": "CollectionEntry",
+  "type": "object",
+  "properties": {
+    "aircraftId": {
+      "type": "string",
+      "description": "Identifiant stable du catalogue (vide pour un ajout manuel)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "debloque",
+        "a_debloquer",
+        "wishlist"
+      ],
+      "enumColors": [
+        "green",
+        "yellow",
+        "blue"
+      ],
+      "default": "a_debloquer"
+    },
+    "favorite": {
+      "type": "boolean",
+      "default": false,
+      "description": "Favori ind\u00e9pendant du statut"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes priv\u00e9es, jamais incluses dans un partage"
+    },
+    "isManual": {
+      "type": "boolean",
+      "default": false
+    },
+    "label": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "string"
+    },
+    "photoUri": {
+      "type": "string",
+      "description": "Photo priv\u00e9e d'un ajout manuel"
+    },
+    "slCost": {
+      "type": "number"
+    },
+    "rank": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "created_by_id": "{{user.id}}"
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

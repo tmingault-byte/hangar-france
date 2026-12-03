@@ -1,18 +1,46 @@
 import React, { useState } from 'react';
-import { StyleSheet, Text, View, TextInput, FlatList, Image, SafeAreaView, Modal, TouchableOpacity, Linking } from 'react-native';
+import { StyleSheet, Text, View, TextInput, FlatList, Image, SafeAreaView, Modal, TouchableOpacity, Linking, Alert } from 'react-native';
 import catalog from '../data/hangar-france.json';
+
+const WISHLIST_KEY = 'hangar-france:wishlist:v1';
+
+function readWishlist() {
+  try {
+    const saved = JSON.parse(globalThis.localStorage.getItem(WISHLIST_KEY));
+    return Array.isArray(saved) ? saved.filter(id => typeof id === 'string') : [];
+  } catch {
+    return [];
+  }
+}
 
 export default function App() {
   const [search, setSearch] = useState('');
   const [selectedAircraft, setSelectedAircraft] = useState(null);
+  const [wishlist, setWishlist] = useState(readWishlist);
+  const [storageError, setStorageError] = useState(false);
+  const [viewMode, setViewMode] = useState('catalog'); // 'catalog' or 'wishlist'
+  const toggleWishlist = (id) => {
+    const next = wishlist.includes(id)
+      ? wishlist.filter(savedId => savedId !== id)
+      : [...wishlist, id];
+    try {
+      globalThis.localStorage.setItem(WISHLIST_KEY, JSON.stringify(next));
+      setWishlist(next);
+      setStorageError(false);
+    } catch {
+      setStorageError(true);
+    }
+  };
 
   const filteredData = catalog.aircraft.filter(item =>
     item.name?.toLowerCase().includes(search.toLowerCase()) ||
     item.id?.toLowerCase().includes(search.toLowerCase())
   );
 
+  const wishlistData = catalog.aircraft.filter(item => wishlist.includes(item.id));
+
   const formatPrice = (silverLions) => {
-    if (silverLions === null) return 'Sans tarif SL';
+    if (silverLions == null) return 'Sans tarif SL';
     if (silverLions === 0) return 'Gratuit';
     return `${silverLions.toLocaleString('fr-FR').replace(/\s/g, ' ')} SL`;
   };
@@ -32,32 +60,70 @@ export default function App() {
     </TouchableOpacity>
   );
 
+  const totalSL = wishlistData.reduce((acc, item) => {
+    const sl = item.purchase?.silverLions;
+    return (sl && sl > 0) ? acc + sl : acc;
+  }, 0);
+
   const handleOpenSource = async () => {
     if (selectedAircraft?.source?.url) {
       await Linking.openURL(selectedAircraft.source.url);
+    } else {
+      Alert.alert("Erreur", "Aucune URL source disponible.");
     }
   };
 
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Hangar France</Text>
-        <TextInput
-          style={styles.searchInput}
-          placeholder="Rechercher par nom ou ID..."
-          value={search}
-          onChangeText={setSearch}
-          placeholderTextColor="#666"
-        />
+        <Text style={styles.headerTitle}>{viewMode === 'catalog' ? 'Hangar France' : 'Ma Wishlist'}</Text>
+        <View style={styles.headerActions}>
+          {viewMode === 'catalog' ? (
+            <TouchableOpacity
+              style={styles.searchBtn}
+              onPress={() => setViewMode('wishlist')}
+            >
+              <Text style={styles.headerActionText}>Wishlist</Text>
+            </TouchableOpacity>
+          ) : (
+            <TouchableOpacity
+              style={styles.searchBtn}
+              onPress={() => setViewMode('catalog')}
+            >
+              <Text style={styles.headerActionText}>Catalogue</Text>
+            </TouchableOpacity>
+          )}
+        </View>
+        {viewMode === 'catalog' && (
+          <TextInput
+            style={styles.searchInput}
+            placeholder="Rechercher par nom ou ID..."
+            value={search}
+            onChangeText={setSearch}
+            placeholderTextColor="#666"
+          />
+        )}
       </View>
+
       <FlatList
-        data={filteredData}
+        data={viewMode === 'catalog' ? filteredData : wishlistData}
         renderItem={renderItem}
         keyExtractor={(item) => item.id}
         numColumns={2}
         contentContainerStyle={styles.listContent}
-        listEmptyComponent={<Text style={styles.emptyText}>Aucun résultat</Text>}
+        listEmptyComponent={
+          <Text style={styles.emptyText}>
+            {viewMode === 'catalog' ? 'Aucun résultat' : 'Votre wishlist est vide'}
+          </Text>
+        }
       />
+
+      {viewMode === 'wishlist' && (
+        <View style={styles.wishlistSummary}>
+          <Text style={styles.summaryTitle}>Total wishlist · {totalSL === 0 ? '0 SL' : formatPrice(totalSL)}</Text>
+          <Text>{wishlistData.filter(item => item.purchase?.silverLions == null).length} sans tarif SL</Text>
+        </View>
+      )}
 
       <Modal
         visible={!!selectedAircraft}
@@ -88,12 +154,25 @@ export default function App() {
                   <Text style={styles.modalStat}>Points de recherche: {selectedAircraft.researchPoints}</Text>
                   <Text style={styles.modalStat}>Prix: {formatPrice(selectedAircraft.purchase?.silverLions)}</Text>
                   <Text style={styles.modalSource}>Vérifié le : {selectedAircraft.source?.checkedOn}</Text>
+                  {storageError && <Text accessibilityRole="alert">La wishlist n’a pas pu être enregistrée.</Text>}
 
                   <TouchableOpacity
-                    style={styles.modalButton}
+                    style={[
+                      styles.modalButton,
+                      wishlist.includes(selectedAircraft.id) && styles.wishlistButtonActive
+                    ]}
+                    onPress={() => toggleWishlist(selectedAircraft.id)}
+                  >
+                    <Text style={styles.modalButtonText}>
+                      {wishlist.includes(selectedAircraft.id) ? 'Retirer de la Wishlist' : 'Ajouter à la Wishlist'}
+                    </Text>
+                  </TouchableOpacity>
+
+                  <TouchableOpacity
+                    style={styles.modalButtonSecondary}
                     onPress={handleOpenSource}
                   >
-                    <Text style={styles.modalButtonText}>Voir la source</Text>
+                    <Text style={styles.modalButtonTextSecondary}>Voir la source</Text>
                   </TouchableOpacity>
                 </View>
               </>
@@ -126,6 +205,19 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: 'bold',
     marginBottom: 10,
+  },
+  headerActions: {
+    flexDirection: 'row',
+    marginBottom: 10,
+  },
+  searchBtn: {
+    backgroundColor: '#A63C1D',
+    padding: 8,
+    borderRadius: 5,
+  },
+  headerActionText: {
+    color: '#fff',
+    fontWeight: 'bold',
   },
   searchInput: {
     backgroundColor: '#fff',
@@ -257,9 +349,24 @@ const styles = StyleSheet.create({
     padding: 15,
     borderRadius: 10,
     alignItems: 'center',
+    marginBottom: 10,
+  },
+  wishlistButtonActive: {
+    backgroundColor: '#A63C1D',
   },
   modalButtonText: {
     color: '#fff',
+    fontWeight: 'bold',
+    fontSize: 16,
+  },
+  modalButtonSecondary: {
+    backgroundColor: '#E0E0E0',
+    padding: 15,
+    borderRadius: 10,
+    alignItems: 'center',
+  },
+  modalButtonTextSecondary: {
+    color: '#333',
     fontWeight: 'bold',
     fontSize: 16,
   },
@@ -270,5 +377,22 @@ const styles = StyleSheet.create({
   modalCloseText: {
     color: '#666',
     textDecorationLine: 'underline',
+  },
+  wishlistSummary: {
+    padding: 15,
+    backgroundColor: '#fff',
+    borderTopWidth: 2,
+    borderTopColor: '#A63C1D',
+    alignItems: 'center',
+  },
+  summaryTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#102338',
+  },
+  centered: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
   }
 });

@@ -17,5 +17,7 @@ de l’éditeur. J’ai retiré ensuite l’entrée de test et vérifié le reto
 de chargement pendant l’essai. Le rechargement de l’onglet a rétabli
 l’aperçu et permis de vérifier la persistance.
 
-La connexion Git de l’éditeur demande le plan Builder. Le code Base44
-reste à récupérer. Aucun changement de formule n’a été engagé.
+La connexion Git de l’éditeur demande le plan Builder. Le code a été récupéré par la CLI officielle dans [source/](source/).
+Le projet d’origine est inchangé. La CLI a créé une copie avec une base
+vide. La configuration locale de compte et les identifiants de liaison
+restent hors dépôt. Aucun changement de formule n’a été engagé.
