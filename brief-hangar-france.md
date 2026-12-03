@@ -1,9 +1,9 @@
 # Hangar France
 
-Créer une application mobile de cartes à collectionner consacrée aux avions
+Créer une webapp responsive de cartes à collectionner consacrée aux avions
 français de War Thunder. Le catalogue initial est le fichier
 `data/hangar-france.json` (65 variantes, version 2026-12-03.3).
-Ce brief sert aux trois parcours de l’exercice.
+Ce brief aligne les deux webapps et guide le cadrage dans Maestro.
 
 ## Premier parcours à tester
 
@@ -36,12 +36,12 @@ Ce brief sert aux trois parcours de l’exercice.
 
 ## Parcours de production
 
-- LM Studio génère le code React Native pour Expo et le script Python. Expo Go
-  ou Expo Snack sert à vérifier le rendu sur téléphone.
-- Base44 ou Lovable génère une version no-code mobile du même parcours.
-  Conserver le code exporté dans le dépôt de rendu.
-- Maestro produit la spécification, puis les tests d’acceptation, puis
-  l’implémentation. Faire valider la spécification avant de lancer le code.
+- Base44 réalise une webapp et fournit son aperçu.
+- Bionic, avec Gemma en local, génère la seconde webapp. L’implémentation
+  engagée en React Native est servie dans le navigateur par Expo Web.
+- Maestro avec Codex formalise les spécifications, le découpage et les tests
+  d’acceptation utilisés pour guider Bionic.
 
-Comparer les résultats sur le même lot de données et conserver les preuves
-(temps réel, captures, frais, limites, tests et exports) pour le PDF compact.
+Le PDF compare les deux réalisations web sur le même lot de données et décrit
+le rôle de Maestro dans le cadrage. Conserver les preuves d’essai, les frais
+réels et les limites observées.

@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { StyleSheet, Text, View, TextInput, FlatList, Image, SafeAreaView } from 'react-native';
+import { StyleSheet, Text, View, TextInput, FlatList, Image, SafeAreaView, Modal, TouchableOpacity, Linking } from 'react-native';
 import catalog from '../data/hangar-france.json';
 
 export default function App() {
   const [search, setSearch] = useState('');
+  const [selectedAircraft, setSelectedAircraft] = useState(null);
 
   const filteredData = catalog.aircraft.filter(item =>
     item.name?.toLowerCase().includes(search.toLowerCase()) ||
@@ -17,7 +18,10 @@ export default function App() {
   };
 
   const renderItem = ({ item }) => (
-    <View style={styles.card}>
+    <TouchableOpacity
+      style={styles.card}
+      onPress={() => setSelectedAircraft(item)}
+    >
       <View style={styles.imageContainer}>
         <Image source={{ uri: item.imageUrl }} style={styles.image} />
       </View>
@@ -25,8 +29,14 @@ export default function App() {
         <Text style={styles.name} numberOfLines={1}>{item.name}</Text>
         <Text style={styles.price}>{formatPrice(item.purchase?.silverLions)}</Text>
       </View>
-    </View>
+    </TouchableOpacity>
   );
+
+  const handleOpenSource = async () => {
+    if (selectedAircraft?.source?.url) {
+      await Linking.openURL(selectedAircraft.source.url);
+    }
+  };
 
   return (
     <SafeAreaView style={styles.container}>
@@ -48,6 +58,55 @@ export default function App() {
         contentContainerStyle={styles.listContent}
         listEmptyComponent={<Text style={styles.emptyText}>Aucun résultat</Text>}
       />
+
+      <Modal
+        visible={!!selectedAircraft}
+        transparent={true}
+        animationType="slide"
+        onRequestClose={() => setSelectedAircraft(null)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalContent}>
+            {selectedAircraft && (
+              <>
+                <View style={styles.modalImageContainer}>
+                  <Image source={{ uri: selectedAircraft.imageUrl }} style={styles.modalImage} />
+                </View>
+                <View style={styles.modalBody}>
+                  <Text style={styles.modalName}>{selectedAircraft.name}</Text>
+                  <Text style={styles.modalRank}>Rang: {selectedAircraft.rank}</Text>
+
+                  <View style={styles.modalStats}>
+                    <Text style={styles.modalStatLabel}>Ratings:</Text>
+                    <Text style={styles.modalStatValue}>
+                      {selectedAircraft.airBattleRating?.ab || '-'}{' | '}
+                      {selectedAircraft.airBattleRating?.rb || '-'}{' | '}
+                      {selectedAircraft.airBattleRating?.sb || '-'}
+                    </Text>
+                  </View>
+
+                  <Text style={styles.modalStat}>Points de recherche: {selectedAircraft.researchPoints}</Text>
+                  <Text style={styles.modalStat}>Prix: {formatPrice(selectedAircraft.purchase?.silverLions)}</Text>
+                  <Text style={styles.modalSource}>Vérifié le : {selectedAircraft.source?.checkedOn}</Text>
+
+                  <TouchableOpacity
+                    style={styles.modalButton}
+                    onPress={handleOpenSource}
+                  >
+                    <Text style={styles.modalButtonText}>Voir la source</Text>
+                  </TouchableOpacity>
+                </View>
+              </>
+            )}
+            <TouchableOpacity
+              style={styles.modalClose}
+              onPress={() => setSelectedAircraft(null)}
+            >
+              <Text style={styles.modalCloseText}>Fermer</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </SafeAreaView>
   );
 }
@@ -125,4 +184,91 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#666',
   },
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.7)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  modalContent: {
+    backgroundColor: '#fff',
+    width: '90%',
+    maxHeight: '80%',
+    borderRadius: 20,
+    padding: 20,
+    overflow: 'hidden',
+  },
+  modalImageContainer: {
+    width: '100%',
+    height: 200,
+    backgroundColor: '#102338',
+    borderRadius: 12,
+    marginBottom: 20,
+    overflow: 'hidden',
+  },
+  modalImage: {
+    width: '100%',
+    height: '100%',
+    resizeMode: 'cover',
+  },
+  modalBody: {
+    paddingHorizontal: 10,
+  },
+  modalName: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#102338',
+    marginBottom: 5,
+  },
+  modalRank: {
+    fontSize: 18,
+    color: '#A63C1D',
+    fontWeight: 'bold',
+    marginBottom: 15,
+  },
+  modalStats: {
+    backgroundColor: '#F4F1E8',
+    padding: 15,
+    borderRadius: 10,
+    marginBottom: 15,
+  },
+  modalStatLabel: {
+    fontWeight: 'bold',
+    marginBottom: 5,
+  },
+  modalStatValue: {
+    fontSize: 16,
+    color: '#333',
+  },
+  modalStat: {
+    fontSize: 16,
+    marginBottom: 5,
+    color: '#333',
+  },
+  modalSource: {
+    fontSize: 12,
+    color: '#666',
+    marginBottom: 20,
+    textAlign: 'center',
+  },
+  modalButton: {
+    backgroundColor: '#102338',
+    padding: 15,
+    borderRadius: 10,
+    alignItems: 'center',
+  },
+  modalButtonText: {
+    color: '#fff',
+    fontWeight: 'bold',
+    fontSize: 16,
+  },
+  modalClose: {
+    marginTop: 15,
+    alignSelf: 'center',
+  },
+  modalCloseText: {
+    color: '#666',
+    textDecorationLine: 'underline',
+  }
 });
