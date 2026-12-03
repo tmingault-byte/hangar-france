@@ -1,14 +1,15 @@
 # L'identité du produit
 
 ## Palette
-- Ardoise : #0F172A : Encadre les avions détourés et donne aux cartes le caractère d’un album d’aviation.
-- Bleu : #0369A1 : Signale l’action principale sur la fiche, de l’ajout à la liste d’envies au déblocage.
-- Blanc froid : #F8FAFC : Offre un fond uni pour comparer les rangs, les indices de bataille et les prix.
-- Encre : #020617 : Rend les noms de variantes et les montants lisibles sur les fonds clairs.
+- Ivoire : #F4F1E8 : Donne aux écrans le fond papier d’un album d’aviation.
+- Blanc : #FFFFFF : Distingue les cartes du fond et facilite la comparaison des données.
+- Bleu nuit : #102338 : Cadre les avions détourés et sert au texte et à la navigation.
+- Rouille : #A63C1D : Signale l’action principale, de l’ajout à la liste d’envies au déblocage.
+- Gris bleuté : #D8DFE4 : Sépare les cartes et leurs données sans concurrencer le visuel.
 
 ## Typographies
-- Titres : Lexend : Distingue les noms courts des variantes et donne du relief aux titres d’album.
-- Texte : Source Sans 3 : Garde les chiffres, les unités et les libellés lisibles sous les vignettes sur téléphone.
+- Titres : Barlow Condensed SemiBold : Donne du relief aux titres d’album et aux noms des variantes sur les cartes étroites.
+- Texte : Inter : Garde les chiffres, les unités et les libellés lisibles sous les vignettes sur téléphone.
 
 ## Ton de voix
 - Direct, avec un verbe qui nomme le geste. « Marquer comme débloqué. »
@@ -18,7 +19,7 @@
 ## Imagerie
 - Montrer le visuel détouré de la variante exacte issu de sa fiche wiki, avec ses marquages et ses couleurs d’origine.
 - Cadrer l’avion entier avec une marge régulière autour du fuselage et des ailes, pour comparer les silhouettes d’une carte à l’autre.
-- Poser le détourage sur un aplat ardoise et conserver la lumière et la matière du visuel source pour que les détails restent lisibles.
+- Poser le détourage sur un aplat bleu nuit et conserver la lumière et la matière du visuel source pour que les détails restent lisibles.
 - Si l’image manque, afficher une vignette neutre et le libellé « Image indisponible » sous le nom de la variante.
 
 ## Ce qu'on ne fait jamais

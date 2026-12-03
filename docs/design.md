@@ -18,7 +18,7 @@
 
 ## Principes d’interface
 
-- Appliquer l’[identité](brand.md) aux vues. Poser les avions détourés sur l’ardoise et réserver le bleu à l’action principale. Sur le blanc froid, afficher les titres et les noms en Lexend, puis les données et les libellés en Source Sans 3, couleur encre.
+- Appliquer l’[identité](brand.md) et la [direction visuelle commune](../DESIGN.md). Dans le Hangar et la Collection, poser les cartes blanches sur le fond ivoire. Utiliser le bleu nuit pour les zones d’illustration, le texte et la navigation, la rouille pour l’action principale de la fiche et le gris bleuté pour les séparateurs. Composer les titres et les noms de variantes en Barlow Condensed SemiBold, le texte et les valeurs en Inter.
 - Prendre deux colonnes quand la largeur le permet et une seule quand les libellés manquent de place. Garder les détails techniques dans la fiche. Trier les cartes selon le [PRD](prd.md), par rang, nom puis identifiant.
 - Nommer les gestes et leurs effets. « Marquer comme débloqué », « Achat : 22 000 SL », « Toute personne qui a le lien peut ouvrir la liste ». Afficher « Gratuit » pour zéro et « Sans tarif SL » pour un prix inconnu.
 - Si une image manque, garder la carte et ses données visibles avec une vignette neutre et « Image indisponible ». Hors connexion, garder le catalogue embarqué consultable.
